@@ -49,3 +49,8 @@ createRoot(document.getElementById('root'))
     <div id="root"></div>
 </body>
 ```
+
+## Editor
+
+### Settings
+The settings definition is declared in the Isolated Block Editor [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/src/index.js#L109)
