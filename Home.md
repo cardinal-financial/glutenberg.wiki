@@ -13,6 +13,9 @@ The Isolated Block Editor package built as a module enables an app to have finer
 import { StrictMode, createRoot } from '@wordpress/element';
 import IsolatedBlockEditor, { EditorLoaded, ToolbarSlot } from '@automattic/isolated-block-editor';
 
+import '@automattic/isolated-block-editor/build-browser/core.css';
+import '@automattic/isolated-block-editor/build-browser/isolated-block-editor.css';
+
 createRoot(document.getElementById('root'))
   .render(
     <StrictMode>
@@ -51,6 +54,9 @@ createRoot(document.getElementById('root'))
 ```
 
 ## Editor
+Even though Gutenberg is open-source, the documentation for it is spread around.
+The official [Wordpress Block Editor Handbook](https://developer.wordpress.org/block-editor/) can show you how to register blocks, creating blocks and components, as well a reference for their components.
 
 ### Settings
-The settings definition is declared in the Isolated Block Editor [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/src/index.js#L109)
+Use the settings definition declaration in the Isolated Block Editor [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/src/index.js#L109) when wanting to reference/change settings.
+
