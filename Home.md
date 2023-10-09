@@ -88,4 +88,5 @@ Try the following the fix the corrupt dependencies:
   * If running the latest Isolated Block Editor then the `yarn.lock` to copy from is in the `trunk` branch
 * Run `yarn`
 
-
+## React/Element
+`@wordpress/element` is a wrapper around `React` and `ReactDOM` package so that WordPress can control the React version to help compatibility with their components. It is best practice to keep using @wordpress/element for react functions when creating Gutenberg blocks and components. Anywhere outside is fine safe to use React.
