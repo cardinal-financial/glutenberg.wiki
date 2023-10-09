@@ -1,7 +1,7 @@
 The Isolated Block Editor package built as a module enables an app to have finer control of the editor, ease of use, and more features to take advantage of such as access to when the editor has loaded and `CollaborativeEditing`.
 
 ## Requirements:
-* Yarn v1.x (dependency handling)
+* Yarn v1.x (dependency handling, NPM will not work)
 * @automattic/isolated-block-editor >= 2.26.0
 * @wordpress/element >= 5.14.0
 * react >= 18.2.0
@@ -85,7 +85,7 @@ If you encounter the error in the screenshot or any other unknown error from the
 
 <img width="738" alt="image" src="https://github.com/cardinal-financial/glutenberg/assets/45335671/de29a308-18b4-4cbc-b162-e6498611620a">
 
-Try the following to fix the corrupt dependencies:
+Try the following to fix the corrupted dependencies:
 * Run `rm -rf node_modules`
 * Replace `yarn.lock` with the `yarn.lock` in the Isolated Block Editors repo
   * If running the latest Isolated Block Editor then the `yarn.lock` to copy from is in the `trunk` branch
