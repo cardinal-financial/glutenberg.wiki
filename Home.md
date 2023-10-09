@@ -55,8 +55,37 @@ createRoot(document.getElementById('root'))
 
 ## Editor
 Even though Gutenberg is open-source, the documentation for it is spread around.
-The official [Wordpress Block Editor Handbook](https://developer.wordpress.org/block-editor/) can show you how to register blocks, creating blocks and components, as well a reference for their components.
+The [Wordpress Block Editor Handbook](https://developer.wordpress.org/block-editor/) is the official documentation for the Gutenberg editor, including information on how to use the isolated Gutenberg block editor. It covers topics such as installing the editor, creating custom blocks, and extending the editor’s functionality.
+
+Here is a list of other sources to use:
+- [Isolated Block Editor Repo](https://github.com/Automattic/isolated-block-editor/)
+  - References on how the package can be implemented
+- [Gutenberg Storybook](https://wordpress.github.io/gutenberg)
+  - Great for referencing built-in components for the editor and the editor itself. In most cases, a component you need is already made
+- [Latest Wordpress Gutenberg Demo](https://wordpress.org/gutenberg/)
+- [Drupal Gutenberg Demo](https://drupalgutenberg.org/demo)
+- [Frontkom](https://github.com/front)
+  - They were one of the first to extract Gutenberg from WordPress and they have great block resources
+- [Gutenberg Repo](https://github.com/WordPress/gutenberg)
+  - It is a good place to find the latest versions of the editor, as well as to report issues or contribute to the development of the editor
+- [WordPress Forums](https://wordpress.org/documentation/)
+  - These forums are a good place to ask questions and get help with the Gutenberg editor, including the isolated Gutenberg block editor
+- [GutenbergHub](https://gutenberghub.com/)
+  - Great reference for all things Gutenberg
+
 
 ### Settings
 Use the settings definition declaration in the Isolated Block Editor [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/src/index.js#L109) when wanting to reference/change settings.
+
+### Common Problems
+If you encounter the error in the screenshot or any other unknown error from the editor then there is a chance your lock dependencies are corrupted:
+
+<img width="738" alt="image" src="https://github.com/cardinal-financial/glutenberg/assets/45335671/de29a308-18b4-4cbc-b162-e6498611620a">
+
+Try the following the fix the corrupt dependencies:
+* Run `rm -rf node_modules`
+* Replace `yarn.lock` with the `yarn.lock` in the Isolated Block Editors repo
+  * If running the latest Isolated Block Editor then the `yarn.lock` to copy from is in the `trunk` branch
+* Run `yarn`
+
 
