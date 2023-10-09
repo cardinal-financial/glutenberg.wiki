@@ -85,7 +85,7 @@ If you encounter the error in the screenshot or any other unknown error from the
 
 <img width="738" alt="image" src="https://github.com/cardinal-financial/glutenberg/assets/45335671/de29a308-18b4-4cbc-b162-e6498611620a">
 
-Try the following the fix the corrupt dependencies:
+Try the following to fix the corrupt dependencies:
 * Run `rm -rf node_modules`
 * Replace `yarn.lock` with the `yarn.lock` in the Isolated Block Editors repo
   * If running the latest Isolated Block Editor then the `yarn.lock` to copy from is in the `trunk` branch
