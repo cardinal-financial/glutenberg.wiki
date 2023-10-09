@@ -78,7 +78,7 @@ Here is a list of other sources to use:
 Use the settings definition declaration in the Isolated Block Editor [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/src/index.js#L109) when wanting to reference/change settings.
 
 ### React/Element
-`@wordpress/element` is a wrapper around `React` and `ReactDOM` package so that WordPress can control the React version to help compatibility with their components. It is best practice to keep using @wordpress/element for react functions when creating Gutenberg blocks and components. Anywhere outside is fine safe to use React.
+`@wordpress/element` is a wrapper around `React` and `ReactDOM` package so that WordPress can control the React version to help compatibility with their components. It is best practice to keep using @wordpress/element for react functions when creating Gutenberg blocks and components. Anywhere outside is safe to use React.
 
 ### Common Problems
 If you encounter the error in the screenshot or any other unknown error from the editor then there is a chance your lock dependencies are corrupted:
