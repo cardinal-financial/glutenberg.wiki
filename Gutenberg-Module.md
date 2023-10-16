@@ -1,5 +1,7 @@
 The Isolated Block Editor package built as a module enables an app to have finer control of the editor, ease of use, and more features to take advantage of such as access to when the editor has loaded and `CollaborativeEditing`.
 
+***
+
 ## Requirements:
 * Yarn v1.x (dependency handling, NPM will not work)
 * @automattic/isolated-block-editor >= 2.26.0
