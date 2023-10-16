@@ -80,6 +80,12 @@ Use the settings definition declaration in the Isolated Block Editor [here](http
 ### React/Element
 `@wordpress/element` is a wrapper around `React` and `ReactDOM` package so that WordPress can control the React version to help compatibility with their components. It is best practice to keep using @wordpress/element for react functions when creating Gutenberg blocks and components. Anywhere outside is safe to use React.
 
+### Updating
+To ensure WordPress dependency versions do not get corrupt follow these steps when updating:
+* Change `@automattic/isolated-block-editor` version in package.json
+* Adjust any `@wordpress/*` package versions to match what `@automattic/isolated-block-editor` [uses](https://github.com/Automattic/isolated-block-editor/blob/trunk/package.json)
+* Follow Common Problems section now to avoid dependency errors
+
 ### Common Problems
 If you encounter the error in the screenshot or any other unknown error from the editor then there is a chance your lock dependencies are corrupted:
 
