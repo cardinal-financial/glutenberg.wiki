@@ -85,7 +85,7 @@ Use the settings definition declaration in the Isolated Block Editor [here](http
 ### Updating
 _This example will assume you are updating to the latest package version so the repo links will be based on the `trunk` branch of the `@automattic/isolated-block-editor`. If you are updating to an older version, download that release's source code and use those files instead._
 
-To ensure WordPress dependency versions do not get corrupt follow these steps when updating:
+To ensure WordPress dependency versions do not get corrupted follow these steps when updating:
 * Change `@automattic/isolated-block-editor` version in package.json to latest
 * Adjust any `@wordpress/*` package versions to match what `@automattic/isolated-block-editor` uses [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/package.json)
 * Run `rm -rf node_modules`
