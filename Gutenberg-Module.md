@@ -86,7 +86,7 @@ To ensure WordPress dependency versions do not get corrupt follow these steps wh
 * Adjust any `@wordpress/*` package versions to match what `@automattic/isolated-block-editor` [uses](https://github.com/Automattic/isolated-block-editor/blob/trunk/package.json)
 * Run `rm -rf node_modules`
 * Replace yarn.lock with the latest `@automattic/isolated-block-editor` yarn.lock [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/yarn.lock)
-  * See Common Problems on why this
+  * See [Common Problems](https://github.com/cardinal-financial/glutenberg/wiki/Gutenberg-Module#common-problems) section on why this
 
 ### Common Problems
 If you encounter the error in the screenshot or any other unknown error from the editor then there is a chance your lock dependencies are corrupted:
