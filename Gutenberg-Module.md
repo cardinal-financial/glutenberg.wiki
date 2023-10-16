@@ -84,7 +84,9 @@ Use the settings definition declaration in the Isolated Block Editor [here](http
 To ensure WordPress dependency versions do not get corrupt follow these steps when updating:
 * Change `@automattic/isolated-block-editor` version in package.json
 * Adjust any `@wordpress/*` package versions to match what `@automattic/isolated-block-editor` [uses](https://github.com/Automattic/isolated-block-editor/blob/trunk/package.json)
-* Follow Common Problems section now to avoid dependency errors
+* Run `rm -rf node_modules`
+* Replace yarn.lock with the latest `@automattic/isolated-block-editor` yarn.lock [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/yarn.lock)
+  * See Common Problems on why this
 
 ### Common Problems
 If you encounter the error in the screenshot or any other unknown error from the editor then there is a chance your lock dependencies are corrupted:
