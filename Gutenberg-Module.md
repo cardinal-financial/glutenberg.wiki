@@ -91,6 +91,7 @@ To ensure WordPress dependency versions do not get corrupted follow these steps 
 * Run `rm -rf node_modules`
 * Replace yarn.lock with the latest `@automattic/isolated-block-editor` yarn.lock [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/yarn.lock)
   * See [Common Problems](https://github.com/cardinal-financial/glutenberg/wiki/Gutenberg-Module#common-problems) section on why this
+* Run `yarn` to install
 
 ### Common Problems
 If you encounter the error in the screenshot or any other unknown error from the editor then there is a chance your lock dependencies are corrupted:
