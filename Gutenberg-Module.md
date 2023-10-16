@@ -83,7 +83,7 @@ Use the settings definition declaration in the Isolated Block Editor [here](http
 ### Updating
 To ensure WordPress dependency versions do not get corrupt follow these steps when updating:
 * Change `@automattic/isolated-block-editor` version in package.json
-* Adjust any `@wordpress/*` package versions to match what `@automattic/isolated-block-editor` [uses](https://github.com/Automattic/isolated-block-editor/blob/trunk/package.json)
+* Adjust any `@wordpress/*` package versions to match what `@automattic/isolated-block-editor` uses [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/package.json)
 * Run `rm -rf node_modules`
 * Replace yarn.lock with the latest `@automattic/isolated-block-editor` yarn.lock [here](https://github.com/Automattic/isolated-block-editor/blob/trunk/yarn.lock)
   * See [Common Problems](https://github.com/cardinal-financial/glutenberg/wiki/Gutenberg-Module#common-problems) section on why this
